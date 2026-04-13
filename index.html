@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stack & Sons Burgers — Smash Burgers, Crispy Fries, Good People</title>
+  <meta name="description" content="Stack & Sons Burgers is a family-run smash burger joint serving up bold flavors and neighborhood vibes since 1987." />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Inter:wght@300;400;500;600&family=Bebas+Neue&display=swap" rel="stylesheet" />
+
+  <!-- Phosphor Icons -->
+  <script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ===================== NAVIGATION ===================== -->
+  <header class="nav-wrapper" id="navbar">
+    <nav class="nav container">
+      <!-- Logo -->
+      <a href="#hero" class="nav-logo">
+        <span class="nav-logo__icon">&#9829;</span>
+        Stack <span>&amp;</span> Sons
+      </a>
+
+      <!-- Desktop nav links -->
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#story" class="nav-link">Our Story</a></li>
+        <li><a href="#menu" class="nav-link">Menu</a></li>
+        <li><a href="#gallery" class="nav-link">Gallery</a></li>
+        <li><a href="#hours" class="nav-link">Hours &amp; Location</a></li>
+        <li>
+          <a href="#menu" class="btn btn--nav">Order Now</a>
+        </li>
+      </ul>
+
+      <!-- Mobile hamburger toggle -->
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+        <i class="ph ph-list" id="menuIcon"></i>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ===================== HERO ===================== -->
+    <section class="hero" id="hero">
+      <div class="hero__overlay"></div>
+      <div class="hero__content container">
+        <p class="hero__eyebrow">Est. 1987 · Family Run · American Made
+
+        </p>
+        <h1 class="hero__title">
+          Built on Beef.<br />
+          <em>Made with Love.</em>
+        </h1>
+        <p class="hero__tagline">
+          Smash burgers so good, you'll forget everything else.
+        </p>
+        <a href="#menu" class="btn btn--hero">See Our Menu</a>
+      </div>
+      <div class="hero__scroll-hint">
+        <i class="ph ph-arrow-down"></i>
+      </div>
+    </section>
+
+    <!-- ===================== OUR STORY ===================== -->
+    <section class="story section" id="story">
+      <div class="container story__inner">
+
+        <!-- Decorative badge -->
+        <div class="story__badge">
+          <span class="story__badge-year">1987</span>
+          <span class="story__badge-label">Since</span>
+        </div>
+
+        <div class="story__text">
+          <p class="section-eyebrow">Our Story</p>
+          <h2 class="section-title">A Family Recipe.<br />A Neighborhood Institution.</h2>
+          <p class="story__body">
+            It started in a two-car garage on Maple Avenue. Raymond Stack Sr. had one cast-iron griddle, a secret seasoning blend, and a stubborn belief that a truly great burger didn't need anything fancy — just quality beef, a screaming-hot surface, and a whole lot of heart.
+          </p>
+          <p class="story__body">
+            Thirty-seven years later, his sons Ray Jr. and Danny still run every shift themselves. The griddle is the same. The beef is local. And the neighbors keep coming back — because some things are worth holding onto.
+          </p>
+          <div class="story__stats">
+            <div class="story__stat">
+              <span class="story__stat-number">37</span>
+              <span class="story__stat-label">Years in Business</span>
+            </div>
+            <div class="story__stat">
+              <span class="story__stat-number">1</span>
+              <span class="story__stat-label">Original Recipe</span>
+            </div>
+            <div class="story__stat">
+              <span class="story__stat-number">∞</span>
+              <span class="story__stat-label">Smashes Served</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Decorative image placeholder -->
+        <div class="story__image-wrap">
+          <div class="story__image">
+            <span class="story__image-label">The Stack Family, 1991</span>
+          </div>
+          <div class="story__image-accent"></div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===================== MENU ===================== -->
+    <section class="menu section" id="menu">
+      <div class="container">
+        <p class="section-eyebrow">What We're Cooking</p>
+        <h2 class="section-title">The Menu</h2>
+        <p class="section-subtitle">Everything made fresh. Nothing frozen. Ever.</p>
+
+        <!-- Burgers -->
+        <div class="menu-category">
+          <h3 class="menu-category__title">
+            <i class="ph ph-hamburger"></i>
+            Burgers
+          </h3>
+          <div class="menu-grid">
+
+            <article class="menu-card">
+              <div class="menu-card__badge">Fan Favorite</div>
+              <div class="menu-card__body">
+                <div class="menu-card__header">
+                  <h4 class="menu-card__name">The Original Stack</h4>
+                  <span class="menu-card__price">$9.50</span>
+                </div>
+                <p class="menu-card__desc">Two smashed patties, American cheese, Stack sauce, shredded lettuce, dill pickles, white onion on a buttered brioche bun.</p>
+              </div>
+            </article>
+
+            <article class="menu-card">
+              <div class="menu-card__body">
+                <div class="menu-card__header">
+                  <h4 class="menu-card__name">The Sons' Double</h4>
+                  <span class="menu-card__price">$12.00</span>
+                </div>
+                <p class="menu-card__desc">Double smash, double cheddar, caramelized onions, bacon jam, garlic aioli, and a side of pure satisfaction.</p>
+              </div>
+            </article>
+
+            <article class="menu-card">
+              <div class="menu-card__body">
+                <div class="menu-card__header">
+                  <h4 class="menu-card__name">Maple Ave. Mushroom</h4>
+                  <span class="menu-card__price">$11.25</span>
+                </div>
+                <p class="menu-card__desc">Swiss cheese, sautéed cremini mushrooms, truffle mayo, arugula, and crispy shallots on a toasted potato bun.</p>
+              </div>
+            </article>
+
+            <article class="menu-card">
+              <div class="menu-card__badge menu-card__badge--spicy">Spicy</div>
+              <div class="menu-card__body">
+                <div class="menu-card__header">
+                  <h4 class="menu-card__name">The Backyard Fire</h4>
+                  <span class="menu-card__price">$11.75</span>
+                </div>
+                <p class="menu-card__desc">Pepper jack, jalapeño slaw, chipotle mayo, pickled fresno peppers — not for the faint of heart, built for the bold.</p>
+              </div>
+            </article>
+
+            <article class="menu-card">
+              <div class="menu-card__body">
+                <div class="menu-card__header">
+                  <h4 class="menu-card__name">Raymond's Classic</h4>
+                  <span class="menu-card__price">$8.50</span>
+                </div>
+                <p class="menu-card__desc">Single patty, yellow mustard, ketchup, white onion, and pickles. The original. The blueprint. Respect it.</p>
+              </div>
+            </article>
+
+            <article class="menu-card">
+              <div class="menu-card__badge menu-card__badge--veggie">Veggie</div>
+              <div class="menu-card__body">
+                <div class="menu-card__header">
+                  <h4 class="menu-card__name">The Garden Stack</h4>
+                  <span class="menu-card__price">$10.50</span>
+                </div>
+                <p class="menu-card__desc">House-made black bean smash patty, avocado spread, roasted tomato, pickled onion, and herb aioli.</p>
+              </div>
+            </article>
+
+          </div>
+        </div>
+
+        <!-- Sides -->
+        <div class="menu-category">
+          <h3 class="menu-category__title">
+            <i class="ph ph-french-fries"></i>
+            Sides
+          </h3>
+          <div class="menu-grid menu-grid--sides">
+
+            <article class="menu-card">
+              <div class="menu-card__body">
+                <div class="menu-card__header">
+                  <h4 class="menu-card__name">Crispy Smash Fries</h4>
+                  <span class="menu-card__price">$4.00</span>
+                </div>
+                <p class="menu-card__desc">Thin-cut, double-fried, seasoned with our house spice blend. Impossible to eat just one.</p>
+              </div>
+            </article>
+
+            <article class="menu-card">
+              <div class="menu-card__body">
+                <div class="menu-card__header">
+                  <h4 class="menu-card__name">Cheese Sauce Fries</h4>
+                  <span class="menu-card__price">$5.50</span>
+                </div>
+                <p class="menu-card__desc">Our crispy fries drowning in warm house-made cheddar cheese sauce with a dash of hot sauce.</p>
+              </div>
+            </article>
+
+            <article class="menu-card">
+              <div class="menu-card__body">
+                <div class="menu-card__header">
+                  <h4 class="menu-card__name">Onion Rings</h4>
+                  <span class="menu-card__price">$5.00</span>
+                </div>
+                <p class="menu-card__desc">Beer-battered, hand-dipped, fried golden. Served with Stack's smoky dipping sauce.</p>
+              </div>
+            </article>
+
+          </div>
+        </div>
+
+        <!-- Drinks -->
+        <div class="menu-category">
+          <h3 class="menu-category__title">
+            <i class="ph ph-cup"></i>
+            Drinks
+          </h3>
+          <div class="menu-grid menu-grid--sides">
+
+            <article class="menu-card">
+              <div class="menu-card__body">
+                <div class="menu-card__header">
+                  <h4 class="menu-card__name">Hand-Spun Milkshake</h4>
+                  <span class="menu-card__price">$6.50</span>
+                </div>
+                <p class="menu-card__desc">Vanilla, chocolate, or strawberry — thick, real-dairy, spun to order. Add a shot of espresso for $1.</p>
+              </div>
+            </article>
+
+            <article class="menu-card">
+              <div class="menu-card__body">
+                <div class="menu-card__header">
+                  <h4 class="menu-card__name">Fresh Lemonade</h4>
+                  <span class="menu-card__price">$3.50</span>
+                </div>
+                <p class="menu-card__desc">Squeezed in-house every morning. Classic, strawberry, or spicy jalapeño. Refills on us.</p>
+              </div>
+            </article>
+
+            <article class="menu-card">
+              <div class="menu-card__body">
+                <div class="menu-card__header">
+                  <h4 class="menu-card__name">Craft Sodas</h4>
+                  <span class="menu-card__price">$3.00</span>
+                </div>
+                <p class="menu-card__desc">Rotating selection of small-batch craft sodas. Ask your server what's on tap today.</p>
+              </div>
+            </article>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===================== PHOTO GALLERY ===================== -->
+    <section class="gallery section" id="gallery">
+      <div class="container">
+        <p class="section-eyebrow">Food Worth Looking At</p>
+        <h2 class="section-title">Gallery</h2>
+        <p class="section-subtitle">Come hungry. Leave happy. Come back tomorrow.</p>
+
+        <div class="gallery-grid">
+          <div class="gallery-item gallery-item--1">
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600" alt="The Original Stack burger up close" loading="lazy" />
+            <div class="gallery-item__label">
+              <i class="ph ph-camera"></i>
+              The Original Stack — up close
+            </div>
+          </div>
+          <div class="gallery-item gallery-item--2">
+            <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?w=600" alt="Smash burger in progress on the griddle" loading="lazy" />
+            <div class="gallery-item__label">
+              <i class="ph ph-camera"></i>
+              Smash in progress on the griddle
+            </div>
+          </div>
+          <div class="gallery-item gallery-item--3">
+            <img src="https://images.unsplash.com/photo-1586190848861-99aa4a171e90?w=600" alt="Crispy Smash Fries" loading="lazy" />
+            <div class="gallery-item__label">
+              <i class="ph ph-camera"></i>
+              Crispy Smash Fries
+            </div>
+          </div>
+          <div class="gallery-item gallery-item--4">
+            <img src="https://images.unsplash.com/photo-1594212699903-ec8a3eca50f5?w=600" alt="Hand-Spun Vanilla Milkshake" loading="lazy" />
+            <div class="gallery-item__label">
+              <i class="ph ph-camera"></i>
+              Hand-Spun Vanilla Milkshake
+            </div>
+          </div>
+          <div class="gallery-item gallery-item--5">
+            <img src="https://images.unsplash.com/photo-1553979459-d2229ba7433b?w=600" alt="The Backyard Fire burger — full build" loading="lazy" />
+            <div class="gallery-item__label">
+              <i class="ph ph-camera"></i>
+              The Backyard Fire — full build
+            </div>
+          </div>
+          <div class="gallery-item gallery-item--6">
+            <img src="https://images.unsplash.com/photo-1571091718767-18b5b1457add?w=600" alt="Inside Stack & Sons during dinner rush" loading="lazy" />
+            <div class="gallery-item__label">
+              <i class="ph ph-camera"></i>
+              Inside Stack &amp; Sons — dinner rush
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== HOURS & LOCATION ===================== -->
+    <section class="hours section" id="hours">
+      <div class="container hours__inner">
+
+        <!-- Hours Column -->
+        <div class="hours__col">
+          <p class="section-eyebrow">Come Find Us</p>
+          <h2 class="section-title">Hours &amp;<br />Location</h2>
+
+          <div class="hours__table">
+            <div class="hours__row">
+              <span class="hours__day">Monday</span>
+              <span class="hours__time">12:00 AM – 9:00 PM</span>
+            </div>
+            <div class="hours__row">
+              <span class="hours__day">Tuesday</span>
+              <span class="hours__time">11:00 AM – 9:00 PM</span>
+            </div>
+            <div class="hours__row">
+              <span class="hours__day">Wednesday</span>
+              <span class="hours__time">11:00 AM – 9:00 PM</span>
+            </div>
+            <div class="hours__row">
+              <span class="hours__day">Thursday</span>
+              <span class="hours__time">11:00 AM – 10:00 PM</span>
+            </div>
+            <div class="hours__row hours__row--highlight">
+              <span class="hours__day">Friday</span>
+              <span class="hours__time">11:00 AM – 11:00 PM</span>
+            </div>
+            <div class="hours__row hours__row--highlight">
+              <span class="hours__day">Saturday</span>
+              <span class="hours__time">10:00 AM – 11:00 PM</span>
+            </div>
+            <div class="hours__row">
+              <span class="hours__day">Sunday</span>
+              <span class="hours__time">10:00 AM – 8:00 PM</span>
+            </div>
+          </div>
+
+          <div class="hours__address">
+            <i class="ph ph-map-pin"></i>
+            <div>
+              <strong>418 Maple Avenue</strong><br />
+              Ridgewood, NJ 07450<br />
+              <a href="tel:+12015550187" class="hours__phone">(201) 555-0187</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Google Maps Embed Column -->
+        <div class="hours__map-col">
+          <div class="hours__map">
+            <iframe
+              src="https://maps.google.com/maps?q=Huntington+Beach,CA&output=embed"
+              width="100%"
+              height="400"
+              style="border:0;"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              title="Stack &amp; Sons Burgers — 123 Main Street, Huntington Beach, CA 92648"
+            ></iframe>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+
+      <div class="footer__brand">
+        <p class="footer__logo">Stack &amp; Sons Burgers</p>
+        <p class="footer__tagline">Built on beef. Made with love.</p>
+      </div>
+
+      <div class="footer__links">
+        <p class="footer__col-title">Quick Links</p>
+        <ul>
+          <li><a href="#story">Our Story</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#hours">Hours &amp; Location</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__social-col">
+        <p class="footer__col-title">Follow Along</p>
+        <div class="footer__social">
+          <a href="#" class="footer__social-link" aria-label="Instagram">
+            <i class="ph ph-instagram-logo"></i>
+          </a>
+          <a href="#" class="footer__social-link" aria-label="Facebook">
+            <i class="ph ph-facebook-logo"></i>
+          </a>
+          <a href="#" class="footer__social-link" aria-label="TikTok">
+            <i class="ph ph-tiktok-logo"></i>
+          </a>
+          <a href="#" class="footer__social-link" aria-label="Yelp">
+            <i class="ph ph-star"></i>
+          </a>
+        </div>
+        <p class="footer__social-handle">@stackandsons</p>
+      </div>
+
+    </div>
+
+    <div class="footer__bottom">
+      <p>&copy; 2024 Stack &amp; Sons Burgers. All rights reserved. Made with &#9829; in Ridgewood, NJ.</p>
+    </div>
+  </footer>
+
+  <!-- JavaScript -->
+  <script src="js/main.js"></script>
+
+</body>
+</html>
